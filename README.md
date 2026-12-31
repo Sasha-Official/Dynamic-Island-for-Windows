@@ -23,6 +23,12 @@
 - 🎨 Темы, цвета, размеры и анимации; режим «Не беспокоить».
 - 🔄 Обновления из приложения с подтверждением пользователя.
 
+### ☕ Поддержать проект
+
+Если вам понравился Dynamic Island for Windows и вы хотите поддержать его развитие, можете добровольно угостить разработчика кофе любой суммой. Приложение остаётся полностью бесплатным, без подписок.
+
+[Поддержать на DonationAlerts](https://www.donationalerts.com/r/0sashaofficial0)
+
 ### Обратная связь
 
 Проект продолжает развиваться, и я веду его самостоятельно. Иногда могу упустить небольшие моменты. Если что-то не работает, требует внимания или у вас есть идеи по доработке, пожалуйста, напишите в [Issues](https://github.com/Sasha-Official/Dynamic-Island-for-Windows/issues) или [Discussions](https://github.com/Sasha-Official/Dynamic-Island-for-Windows/discussions). Буду благодарен за обратную связь!
@@ -53,6 +59,12 @@ Run the setup wizard. The other release assets are used by the built-in updater 
 - 📋 Clipboard history, notes, widgets and app groups.
 - 🎨 Themes, colors, sizes and animations; Do Not Disturb mode.
 - 🔄 In-app updates with user confirmation.
+
+### ☕ Support the project
+
+If you enjoy Dynamic Island for Windows and would like to support its development, feel free to buy the developer a coffee with a donation of any amount. The app remains completely free with no subscriptions.
+
+[Support on DonationAlerts](https://www.donationalerts.com/r/0sashaofficial0)
 
 ### Feedback
 
