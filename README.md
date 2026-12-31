@@ -33,7 +33,7 @@
 
 Проект продолжает развиваться, и я веду его самостоятельно. Иногда могу упустить небольшие моменты. Если что-то не работает, требует внимания или у вас есть идеи по доработке, пожалуйста, напишите в [Issues](https://github.com/Sasha-Official/Dynamic-Island-for-Windows/issues) или [Discussions](https://github.com/Sasha-Official/Dynamic-Island-for-Windows/discussions). Буду благодарен за обратную связь!
 
-[Официальный Telegram-канал](https://t.me/+rgbBni-EmII2MzIy) — новости и обновления проекта.
+Также можно писать в комментариях под постом релиза в [официальном Telegram-канале](https://t.me/+rgbBni-EmII2MzIy).
 
 ---
 
@@ -70,4 +70,4 @@ If you enjoy Dynamic Island for Windows and would like to support its developmen
 
 This project is actively evolving, and I develop it on my own. I may occasionally miss small details. If something is not working, needs attention, or you have ideas for improvements, please let me know in [Issues](https://github.com/Sasha-Official/Dynamic-Island-for-Windows/issues) or [Discussions](https://github.com/Sasha-Official/Dynamic-Island-for-Windows/discussions). Your feedback is much appreciated!
 
-[Official Telegram channel](https://t.me/+rgbBni-EmII2MzIy) — project news and updates.
+You can also leave comments under the release post in the [official Telegram channel](https://t.me/+rgbBni-EmII2MzIy).
